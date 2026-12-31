@@ -1,0 +1,6 @@
+[
+  { "name": "Alex",  "color": "#9fc0d0", "outfit": "#26333a", "backpack": "#3a2e22", "size": 1 },
+  { "name": "Meera", "color": "#e06a72", "outfit": "#6e1f2a", "backpack": "#171717", "size": 0.93, "hair": "#2a140a" },
+  { "name": "Kabir", "color": "#a9c060", "outfit": "#3d4a22", "backpack": "#5a3a1c", "size": 1.05 },
+  { "name": "Zara",  "color": "#a47ae0", "outfit": "#3a2060", "backpack": "#c4922c", "size": 0.95, "hair": "#120805", "scarf": "#e8b03a", "cap": "#2a1548" }
+]
